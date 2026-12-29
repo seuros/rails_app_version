@@ -11,3 +11,4 @@ gem "rubocop-rails-omakase", require: false
 gem "dotenv-rails", require: "dotenv/load"
 
 gem "mocha", "~> 4.0"
+gem "padded_cell", "~> 0.6", require: false if RUBY_ENGINE == "ruby" && RUBY_VERSION >= "4.0"

@@ -34,8 +34,8 @@ jobs:
         ruby:
           - '3.4'
           - '4.0'
+          - '4.1'
         rails:
-          - r8
           - r81
           - edge
     steps:
@@ -63,4 +63,4 @@ jobs:
         env:
           RAILS_APP_ENV: sandbox
           BUNDLE_GEMFILE: gemfiles/${{ matrix.rails }}.gemfile
-        run: bin/rails test
+        run: bundle exec rake test

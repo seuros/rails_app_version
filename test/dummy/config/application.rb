@@ -11,7 +11,7 @@ module Dummy
   class Application < Rails::Application
     # Pinned to the oldest supported Rails so the edge appraisal doesn't fail
     # on defaults that only exist on main.
-    config.load_defaults 8.0
+    config.load_defaults 8.1
     config.api_only = true
   end
 end

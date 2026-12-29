@@ -120,9 +120,9 @@ resolution order is:
 
 1. An explicit `revision:` in `config/app_version.yml`, if set
 2. `Rails.application.revision` (Rails 8.2+)
-3. On Rails 8.0/8.1 only: `ENV["REVISION"]`, then the `REVISION` file
+3. On Rails 8.1 only: `ENV["REVISION"]`, then the `REVISION` file
 
-On Rails 8.0 and 8.1 there is no `git rev-parse` fallback: deploy a `REVISION` file or set `ENV["REVISION"]` rather
+On Rails 8.1 there is no `git rev-parse` fallback: deploy a `REVISION` file or set `ENV["REVISION"]` rather
 than shelling out on every boot. Step 3 goes away once Rails 8.2 is the minimum supported version.
 
 You can customize this configuration for different environments, though we recommend maintaining version information in
@@ -235,9 +235,9 @@ To exit, press `Ctrl + D`.
 ## Requirements
 
 - Ruby >= 3.4
-- Rails >= 8.0
+- Rails >= 8.1
 
-CI runs the suite against Ruby 3.4 and 4.0, on Rails 8.0, 8.1 and `rails/rails@main`.
+CI runs the suite against Ruby 3.4, 4.0 and 4.1 on Rails 8.1 and `rails/rails@main`.
 
 ## Version Format
 
